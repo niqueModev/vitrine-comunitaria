@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "nome": "Mercearia MiniBarbosa",
+    "categoria": "Mercearia/Comércio",
+    "descricao": "Alimentos enlatados e secos, hortifruti, laticínios, limpeza e higiene, conveniências",
+    "horario": "Segunda - Sábado, 8hrs às 20hrs",
+    "endereco": "Rua Altamiro Luz Conceição",
+    "tipoContato": "Não possui",
+    "tipoValor": "Não possui"
+  },
+  {
+    "id": "2",
+    "nome": "Bermudas Hurley",
+    "categoria": "Moda e Vestuário",
+    "descricao": "Roupas moda masculina",
+    "horario": "Segunda - Sábado, 10hrs às 20hrs",
+    "endereco": "Rua Garibaldo Prince, Pomar do Rio",
+    "tipoContato": "Whatsapp",
+    "tipoValor": "5571993276284"
+  },
+  {
+    "id": "3",
+    "nome": "Mercadinho Super Bom",
+    "categoria": "Mercearia/Comércio",
+    "descricao": "Alimentos enlatados e secos, hortifruti, laticínios, limpeza e higiene, conveniências",
+    "horario": "Segunda - Sábado, 8hrs às 19hrs, Domingo 8hrs às 12hrs",
+    "endereco": "Rua Queira Deus",
+    "tipoContato": "Não possui",
+    "tipoValor": "Não possui"
+  }
+]
