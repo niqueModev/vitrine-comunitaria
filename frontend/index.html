@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vitrine Comunitária - Lauro de Freitas</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Vitrine Comunitária</h1>
+    <p>Valorizando os pequenos negócios e serviços locais do nosso bairro.</p>
+  </header>
+
+  <section class="controles">
+    <input type="text" id="campo-busca" placeholder="Buscar empreendimento por nome...">
+    
+    <select id="filtro-categoria">
+      <option value="todas">Todas as categorias</option>
+      <option value="Alimentação">Alimentação</option>
+      <option value="Moda e Vestuário">Moda e Vestuário</option>
+      <option value="Mercearia/Comércio">Mercearia/Comércio</option>
+      <option value="Serviços">Serviços</option>
+    </select>
+  </section>
+
+  <main>
+    <section id="lista-empreendimentos" class="grid-cards">
+      <!-- Os cards serão inseridos aqui pelo JavaScript -->
+    </section>
+  </main>
+
+  <section class="cadastro">
+    <h2>Cadastre seu negócio</h2>
+    <form id="form-cadastro">
+      <input type="text" id="nome" placeholder="Nome do empreendimento" required>
+      
+      <select id="categoria" required>
+        <option value="">Selecione a categoria</option>
+        <option value="Alimentação">Alimentação</option>
+        <option value="Moda e Vestuário">Moda e Vestuário</option>
+        <option value="Mercearia/Comércio">Mercearia/Comércio</option>
+        <option value="Serviços">Serviços</option>
+      </select>
+
+      <input type="text" id="descricao" placeholder="Descrição curta do que oferece" required>
+      <input type="text" id="horario" placeholder="Horário (ex: Seg a Sáb, 08h às 18h)">
+      <input type="text" id="endereco" placeholder="Endereço ou ponto de referência">
+
+      <select id="tipoContato">
+        <option value="Não possui">Não possui contato digital</option>
+        <option value="Whatsapp">WhatsApp</option>
+        <option value="Instagram">Instagram</option>
+      </select>
+
+      <input type="text" id="valorContato" placeholder="Número com DDD (só números) ou @instagram">
+
+      <button type="submit">Cadastrar Negócio</button>
+    </form>
+  </section>
+
+  <!-- O script fica no final do body para garantir que todo o HTML já existe quando o JS rodar -->
+  <script src="js/app.js"></script>
+</body>
+</html>
